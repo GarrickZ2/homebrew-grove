@@ -1,26 +1,26 @@
 class Grove < Formula
   desc "The complete AI development workflow — from spec to ship"
   homepage "https://garrickz2.github.io/grove/"
-  version "0.16.7"
+  version "0.17.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/GarrickZ2/grove/releases/download/v#{version}/grove-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "517a5fecd46eb40b77453a81bd12e53ecbe09e5e4c61f181386f96eac99d8ac0"
+      sha256 "958b1f5baa6b14d4e40ab3ae18203860f5f70fa2f4655bbb9bed96fb89833923"
     elsif Hardware::CPU.intel?
       url "https://github.com/GarrickZ2/grove/releases/download/v#{version}/grove-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "e68f5386079492efe25298890bc856ec79007bdda7820ed157f0d5fbc5e9ad14"
+      sha256 "1b078cb34d6b04e7a37debe8377e09f961cc12ab9b7d39d1e1331e49ba5a6382"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/GarrickZ2/grove/releases/download/v#{version}/grove-v#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "54bb86a1094bda0d42b41794acfcf5cbeea804d9f2177821fef7c3a574387316"
+      sha256 "8424e1194759bdb7c4d0f56a15a7878b428e443feb2d01d84c85876b4c8683fd"
     elsif Hardware::CPU.intel?
       url "https://github.com/GarrickZ2/grove/releases/download/v#{version}/grove-v#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "6057a624b0d2c2611afc3302222e636b148e824537ea727e9d474780e2a9245a"
+      sha256 "62bae17c4f82fc000defa0c34f2c96849c1b18382a4c20cd25bb40bb667c22e3"
     end
   end
 
